@@ -1,0 +1,19 @@
+<div class="hero-section">
+  <div class="form-container">
+    <h2>Login</h2>
+    
+    <form (ngSubmit)="loginUser()" #loginForm="ngForm">
+      <input type="text" name="username" placeholder="Username" ngModel required />
+      <input type="password" name="password" placeholder="Password" ngModel required />
+      
+      <button 
+        type="submit" 
+        [ngStyle]="{ 'background-color': loginSuccess ? '#28a745' : '#ff6600' }"
+        class="login-button">
+        {{ loginSuccess ? 'Logged In' : 'Login' }}
+      </button>
+
+      <p *ngIf="loginSuccess" class="success-message">✅ Successfully Logged In!</p>
+    </form>
+  </div>
+</div>

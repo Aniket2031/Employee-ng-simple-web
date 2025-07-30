@@ -1,0 +1,54 @@
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+.background-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%); /* slightly darken image for better text visibility */
+}
+
+.centered-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.title {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #00ffff;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.buttons .btn {
+  padding: 12px 25px;
+  margin: 0 10px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn.login {
+  background-color: #28a745; /* Green */
+  color: white;
+}
+
+.btn.register {
+  background-color: #007bff; /* Blue */
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}

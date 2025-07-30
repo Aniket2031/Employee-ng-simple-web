@@ -1,0 +1,38 @@
+<app-dashboard></app-dashboard>
+
+<div class="hero-section">
+  <div class="form-container">
+    <h2>Register</h2>
+
+    <form [formGroup]="user" (ngSubmit)="register()">
+
+      <input type="text" placeholder="Full Name" formControlName="fullName">
+      <span *ngIf="user.get('fullName')?.touched && user.get('fullName')?.invalid">
+        Invalid Full Name (Min 5 characters)
+      </span>
+
+      <input type="text" placeholder="Email" formControlName="email">
+      <span *ngIf="user.get('email')?.touched && user.get('email')?.invalid">
+        Invalid Email
+      </span>
+
+      <input type="password" placeholder="Password" formControlName="password">
+      <span *ngIf="user.get('password')?.touched && user.get('password')?.invalid">
+        Invalid Password (Min 4 characters)
+      </span>
+
+      <input type="password" placeholder="Confirm Password" formControlName="confirmpassword">
+       <span *ngIf="user.errors?.['passwordMismatch'] && user.get('confirmpassword')?.touched">
+         Passwords do not match
+       </span>
+
+
+      
+      
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</div>
+
+<app-footer></app-footer>
